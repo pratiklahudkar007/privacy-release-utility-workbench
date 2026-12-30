@@ -1,0 +1,121 @@
+{
+  "repeats": 16,
+  "seed_start": 52000,
+  "population": 6000,
+  "k": 5,
+  "max_share": 0.8,
+  "scenarios": {
+    "heterogeneous": {
+      "fine_k_only": {
+        "retention": 0.19313541666666667,
+        "retained_dominant_rate": 0.07838378210087484,
+        "category_tv": 0.06422669307599117,
+        "regional_gap": 0.3369050640853771,
+        "low_k_rate": 0.8068645833333333,
+        "dominant_rate": 0.47194791666666663,
+        "resolution_loss": 0.0
+      },
+      "fine_joint": {
+        "retention": 0.17802083333333335,
+        "retained_dominant_rate": 0.0,
+        "category_tv": 0.04318002501910011,
+        "regional_gap": 0.31217152939551185,
+        "low_k_rate": 0.8068645833333333,
+        "dominant_rate": 0.47194791666666663,
+        "resolution_loss": 0.0
+      },
+      "balanced_k_only": {
+        "retention": 0.94265625,
+        "retained_dominant_rate": 0.01526617504275092,
+        "category_tv": 0.005292572971724367,
+        "regional_gap": 0.7188968276832184,
+        "low_k_rate": 0.05734375,
+        "dominant_rate": 0.03383333333333334,
+        "resolution_loss": 0.04371584699453552
+      },
+      "balanced_joint": {
+        "retention": 0.9282708333333334,
+        "retained_dominant_rate": 0.0,
+        "category_tv": 0.003003445481125534,
+        "regional_gap": 0.7320811077952095,
+        "low_k_rate": 0.05734375,
+        "dominant_rate": 0.03383333333333334,
+        "resolution_loss": 0.04371584699453552
+      },
+      "coarse_k_only": {
+        "retention": 0.9971979166666667,
+        "retained_dominant_rate": 0.0019011139224723783,
+        "category_tv": 0.0002992381464955486,
+        "regional_gap": 0.03552162359993979,
+        "low_k_rate": 0.0028020833333333335,
+        "dominant_rate": 0.0029791666666666664,
+        "resolution_loss": 0.14597970335675253
+      },
+      "coarse_joint": {
+        "retention": 0.9953020833333333,
+        "retained_dominant_rate": 0.0,
+        "category_tv": 0.0007713718343651359,
+        "regional_gap": 0.05194331113631578,
+        "low_k_rate": 0.0028020833333333335,
+        "dominant_rate": 0.0029791666666666664,
+        "resolution_loss": 0.14597970335675253
+      }
+    },
+    "homogeneous": {
+      "fine_k_only": {
+        "retention": 0.19313541666666667,
+        "retained_dominant_rate": 0.08791054334293914,
+        "category_tv": 0.026683025871443757,
+        "regional_gap": 0.3369050640853771,
+        "low_k_rate": 0.8068645833333333,
+        "dominant_rate": 0.49688541666666663,
+        "resolution_loss": 0.0
+      },
+      "fine_joint": {
+        "retention": 0.1761875,
+        "retained_dominant_rate": 0.0,
+        "category_tv": 0.03307677980395478,
+        "regional_gap": 0.31217152939551185,
+        "low_k_rate": 0.8068645833333333,
+        "dominant_rate": 0.49688541666666663,
+        "resolution_loss": 0.0
+      },
+      "balanced_k_only": {
+        "retention": 0.94265625,
+        "retained_dominant_rate": 0.10504127315142998,
+        "category_tv": 0.0073050369142054015,
+        "regional_gap": 0.7188968276832184,
+        "low_k_rate": 0.05734375,
+        "dominant_rate": 0.13573958333333333,
+        "resolution_loss": 0.04371584699453552
+      },
+      "balanced_joint": {
+        "retention": 0.8436354166666666,
+        "retained_dominant_rate": 0.0,
+        "category_tv": 0.05375439660697526,
+        "regional_gap": 0.9770222274190123,
+        "low_k_rate": 0.05734375,
+        "dominant_rate": 0.13573958333333333,
+        "resolution_loss": 0.04371584699453552
+      },
+      "coarse_k_only": {
+        "retention": 0.9971979166666667,
+        "retained_dominant_rate": 0.0712949537675306,
+        "category_tv": 0.0005897945496402364,
+        "regional_gap": 0.03552162359993979,
+        "low_k_rate": 0.0028020833333333335,
+        "dominant_rate": 0.07307291666666665,
+        "resolution_loss": 0.14597970335675253
+      },
+      "coarse_joint": {
+        "retention": 0.9261041666666666,
+        "retained_dominant_rate": 0.0,
+        "category_tv": 0.028504276109390957,
+        "regional_gap": 0.997595453005462,
+        "low_k_rate": 0.0028020833333333335,
+        "dominant_rate": 0.07307291666666665,
+        "resolution_loss": 0.14597970335675253
+      }
+    }
+  }
+}
